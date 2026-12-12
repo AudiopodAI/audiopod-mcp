@@ -11,6 +11,10 @@ Hosted [Model Context Protocol](https://modelcontextprotocol.io) server for **Au
 | **Docs** | https://docs.audiopod.ai/agents · MCP reference https://docs.audiopod.ai/sdks/mcp |
 | **Discovery** | [`/.well-known/mcp/server-card.json`](https://audiopod.ai/.well-known/mcp/server-card.json) |
 
+[![AudioPod MCP server](https://glama.ai/mcp/servers/AudiopodAI/audiopod-mcp/badges/score.svg)](https://glama.ai/mcp/servers/AudiopodAI/audiopod-mcp)
+
+Try it before you connect it: the [Glama listing](https://glama.ai/mcp/servers/AudiopodAI/audiopod-mcp) shows every tool, and you can call them from the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 **Registry names** (official [MCP Registry](https://registry.modelcontextprotocol.io)): `ai.audiopod/audiopod` (full, [`server.json`](./server.json)) and `ai.audiopod/audiopod-core` (core, [`server-core.json`](./server-core.json)).
 
 **Installing with an agent?** [`llms-install.md`](./llms-install.md) is the unattended-install guide — config for each client, how to verify, and the failures to expect.
