@@ -11,6 +11,8 @@ Hosted [Model Context Protocol](https://modelcontextprotocol.io) server for **Au
 | **Docs** | https://docs.audiopod.ai/agents · MCP reference https://docs.audiopod.ai/sdks/mcp |
 | **Discovery** | [`/.well-known/mcp/server-card.json`](https://audiopod.ai/.well-known/mcp/server-card.json) |
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-audiopodai-audiopod-mcp-fb1a67e0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-audiopodai-audiopod-mcp-fb1a67e0)
+
 [![AudioPod MCP server](https://glama.ai/mcp/servers/AudiopodAI/audiopod-mcp/badges/score.svg)](https://glama.ai/mcp/servers/AudiopodAI/audiopod-mcp)
 
 Try it before you connect it: the [Glama listing](https://glama.ai/mcp/servers/AudiopodAI/audiopod-mcp) shows every tool, and you can call them from the [MCP Inspector](https://glama.ai/mcp/inspector).
